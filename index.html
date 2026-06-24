@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GymDex – Datenschutzerklärung / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 18px 80px; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { background:#111; color:#e8e8e8; } a { color:#9bd; } code{background:#222;} }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #8884; padding-bottom: 4px; }
+  h3 { font-size: 1.02rem; margin-top: 1.2rem; }
+  .lang-switch { margin: 16px 0 8px; }
+  .lang-switch button { font: inherit; padding: 6px 14px; margin-right: 8px; cursor: pointer;
+         border: 1px solid #8886; border-radius: 8px; background: transparent; color: inherit; }
+  .lang-switch button[aria-pressed="true"] { background: #4661ff; color: #fff; border-color: #4661ff; }
+  .muted { color: #8888; font-size: 0.9rem; }
+  ul { padding-left: 1.2rem; }
+  code { padding: 1px 5px; border-radius: 4px; background:#0001; }
+  section[hidden] { display: none; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch" role="group" aria-label="Sprache / Language">
+  <button id="btn-de" aria-pressed="true" onclick="setLang('de')">Deutsch</button>
+  <button id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+</div>
+
+<!-- ============================ DEUTSCH ============================ -->
+<section id="de">
+  <h1>Datenschutzerklärung</h1>
+  <p class="muted">App: GymDex (IronCodex) · Stand: 24. Juni 2026</p>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>
+    Dennis Zimmermann<br>
+    E-Mail: <a href="mailto:d.zimmermann92@gmx.de">d.zimmermann92@gmx.de</a>
+  </p>
+  <p>GymDex befindet sich derzeit in einer geschlossenen Test-/Beta-Phase (TestFlight bzw. Firebase App Distribution).</p>
+
+  <h2>2. Welche Daten wir verarbeiten</h2>
+  <ul>
+    <li><strong>Kontodaten:</strong> E-Mail-Adresse und Passwort (verschlüsselt gespeichert) zur Anmeldung.</li>
+    <li><strong>Profil:</strong> Anzeigename, optionaler öffentlicher Handle, Sprache, Einheiten (kg/lbs), Trainingslevel, Haupt-Gym, optional Körpergröße.</li>
+    <li><strong>Trainingsdaten:</strong> Workouts, Übungen, Sätze (Gewicht, Wiederholungen, RIR/RPE), genutzte Geräte, Bestleistungen sowie optionale Qualitäts-Angaben (z. B. Zielmuskel-Treffer, Technik, Schmerz-Markierung).</li>
+    <li><strong>Körper- &amp; Gesundheitsbezogene Daten (optional):</strong> Körperwerte (z. B. Gewicht, Maße) und Wohlbefinden-Einträge (z. B. Schlaf, Stress), sofern du sie selbst einträgst.</li>
+    <li><strong>Fotos &amp; Videos (optional):</strong> Fortschritts-/Check-in-Fotos, eingereichte Gerätefotos sowie ggf. Technik-Videos.</li>
+    <li><strong>Coach-/Athlet-Funktionen (optional):</strong> Freigaben, Verknüpfungen, Notizen und Nachrichten zwischen Coach und Athlet – nur, wenn du diese Funktion nutzt und Freigaben erteilst.</li>
+    <li><strong>Gym-Daten:</strong> von dir gewählte oder eingereichte Studios und deren Geräte-Inventar.</li>
+    <li><strong>Technische &amp; Diagnose-Daten:</strong> Zeitstempel, Geräte-Token für Mitteilungen sowie – nur in Test-Builds – Fehler-/Diagnoseprotokolle zur Verbesserung der App.</li>
+  </ul>
+
+  <h2>3. Zwecke &amp; Rechtsgrundlagen</h2>
+  <ul>
+    <li>Bereitstellung der App-Funktionen (Konto, Training mitschreiben, Fortschritt) – <em>Vertrag/Nutzungsverhältnis, Art. 6 Abs. 1 lit. b DSGVO</em>.</li>
+    <li>Optionale Funktionen (Fotos, Coach-Freigaben, Körper-/Gesundheitsdaten) – <em>deine Einwilligung, Art. 6 Abs. 1 lit. a</em>, bei Gesundheitsdaten zusätzlich <em>Art. 9 Abs. 2 lit. a (ausdrückliche Einwilligung)</em>. Du kannst die Einwilligung jederzeit widerrufen.</li>
+    <li>Stabilität, Fehlerbehebung und Sicherheit der App – <em>berechtigtes Interesse, Art. 6 Abs. 1 lit. f</em>.</li>
+  </ul>
+
+  <h2>4. Hosting &amp; Auftragsverarbeiter</h2>
+  <p>Wir betreiben die App nicht allein. Eingesetzte Dienste:</p>
+  <ul>
+    <li><strong>Supabase</strong> (Supabase Inc.) – Backend für Anmeldung, Datenbank und Datei-Speicher. Hier werden deine Konto- und Trainingsdaten gespeichert. Eine Verarbeitung kann auch außerhalb der EU (z. B. USA) erfolgen; in diesem Fall auf Basis geeigneter Garantien (EU-Standardvertragsklauseln).</li>
+    <li><strong>Apple TestFlight</strong> (Apple Inc.) – Verteilung der iOS-Testversion und ggf. Absturz-/Nutzungsdaten während der Beta.</li>
+    <li><strong>Firebase App Distribution</strong> (Google) – Verteilung der Android-Testversion.</li>
+    <li><strong>Geräte-/Label-Scan:</strong> Texterkennung beim Foto-Scan läuft auf deinem Gerät (Google ML Kit, on-device); Bilder werden dafür nicht an uns übertragen, sofern du nicht aktiv ein Foto einreichst.</li>
+  </ul>
+
+  <h2>5. Speicherdauer</h2>
+  <p>Wir speichern deine Daten, solange dein Konto besteht. Löschst du dein Konto (in der App über „Konto löschen"), werden deine personenbezogenen Daten gelöscht bzw. anonymisiert, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+  <h2>6. Deine Rechte</h2>
+  <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch. Erteilte Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Wende dich dazu an die oben genannte E-Mail-Adresse. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+
+  <h2>7. Konto löschen</h2>
+  <p>Du kannst dein Konto und die zugehörigen Daten jederzeit selbst in der App löschen (Einstellungen → Konto löschen). Alternativ genügt eine kurze E-Mail an uns.</p>
+
+  <h2>8. Kinder</h2>
+  <p>Die App richtet sich an Personen ab 16 Jahren. Jüngere Personen sollten sie nur mit Zustimmung der Erziehungsberechtigten nutzen.</p>
+
+  <h2>9. Änderungen</h2>
+  <p>Wir können diese Datenschutzerklärung anpassen, wenn sich die App oder die Rechtslage ändert. Es gilt jeweils die hier veröffentlichte Fassung.</p>
+</section>
+
+<!-- ============================ ENGLISH ============================ -->
+<section id="en" hidden>
+  <h1>Privacy Policy</h1>
+  <p class="muted">App: GymDex (IronCodex) · Last updated: June 24, 2026</p>
+
+  <h2>1. Controller</h2>
+  <p>
+    Dennis Zimmermann<br>
+    Email: <a href="mailto:d.zimmermann92@gmx.de">d.zimmermann92@gmx.de</a>
+  </p>
+  <p>GymDex is currently in a closed test/beta phase (TestFlight and Firebase App Distribution).</p>
+
+  <h2>2. Data we process</h2>
+  <ul>
+    <li><strong>Account data:</strong> email address and password (stored encrypted) for sign-in.</li>
+    <li><strong>Profile:</strong> display name, optional public handle, language, units (kg/lbs), training level, home gym, optionally body height.</li>
+    <li><strong>Training data:</strong> workouts, exercises, sets (weight, reps, RIR/RPE), machines used, personal records, and optional quality details (e.g. target-muscle hit, technique, pain flag).</li>
+    <li><strong>Body &amp; health-related data (optional):</strong> body metrics (e.g. weight, measurements) and wellness entries (e.g. sleep, stress), if you choose to enter them.</li>
+    <li><strong>Photos &amp; videos (optional):</strong> progress/check-in photos, submitted machine photos, and optionally technique videos.</li>
+    <li><strong>Coach/athlete features (optional):</strong> sharing permissions, links, notes and messages between coach and athlete – only if you use this feature and grant access.</li>
+    <li><strong>Gym data:</strong> gyms you select or submit and their equipment inventory.</li>
+    <li><strong>Technical &amp; diagnostic data:</strong> timestamps, device tokens for notifications, and – only in test builds – error/diagnostic logs to improve the app.</li>
+  </ul>
+
+  <h2>3. Purposes &amp; legal bases</h2>
+  <ul>
+    <li>Providing the app's features (account, workout logging, progress) – <em>performance of a contract, Art. 6(1)(b) GDPR</em>.</li>
+    <li>Optional features (photos, coach sharing, body/health data) – <em>your consent, Art. 6(1)(a)</em>, and for health data also <em>Art. 9(2)(a) (explicit consent)</em>. You can withdraw consent at any time.</li>
+    <li>Stability, debugging and security of the app – <em>legitimate interest, Art. 6(1)(f)</em>.</li>
+  </ul>
+
+  <h2>4. Hosting &amp; processors</h2>
+  <ul>
+    <li><strong>Supabase</strong> (Supabase Inc.) – backend for authentication, database and file storage; this is where your account and training data are stored. Processing may also take place outside the EU (e.g. the USA), in which case based on appropriate safeguards (EU Standard Contractual Clauses).</li>
+    <li><strong>Apple TestFlight</strong> (Apple Inc.) – distribution of the iOS test build and possibly crash/usage data during the beta.</li>
+    <li><strong>Firebase App Distribution</strong> (Google) – distribution of the Android test build.</li>
+    <li><strong>Equipment/label scanning:</strong> text recognition from photos runs on your device (Google ML Kit, on-device); images are not sent to us unless you actively submit a photo.</li>
+  </ul>
+
+  <h2>5. Retention</h2>
+  <p>We store your data for as long as your account exists. If you delete your account (in the app via "Delete account"), your personal data is deleted or anonymized, unless statutory retention obligations apply.</p>
+
+  <h2>6. Your rights</h2>
+  <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. You may withdraw any consent at any time with effect for the future. To exercise these rights, contact the email address above. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+
+  <h2>7. Deleting your account</h2>
+  <p>You can delete your account and associated data at any time within the app (Settings → Delete account). Alternatively, a short email to us is enough.</p>
+
+  <h2>8. Children</h2>
+  <p>The app is intended for people aged 16 and over. Younger users should only use it with the consent of a parent or guardian.</p>
+
+  <h2>9. Changes</h2>
+  <p>We may update this privacy policy as the app or the legal situation changes. The version published here applies.</p>
+</section>
+
+<script>
+  function setLang(l){
+    document.getElementById('de').hidden = (l!=='de');
+    document.getElementById('en').hidden = (l!=='en');
+    document.getElementById('btn-de').setAttribute('aria-pressed', l==='de');
+    document.getElementById('btn-en').setAttribute('aria-pressed', l==='en');
+    document.documentElement.lang = l;
+    try { history.replaceState(null,'', l==='en' ? '#en' : '#de'); } catch(e){}
+  }
+  if (location.hash === '#en') setLang('en');
+</script>
+
+</body>
+</html>
